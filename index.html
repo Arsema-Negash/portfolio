@@ -15,7 +15,7 @@
     <link rel="icon" type="image/jpeg" href="images/favicon.jpg">
   </head>
   <body>
-    <header>
+    <header id="top">
     <canvas id="logo" width="120" height="120">
         Arsema Negash logo
     </canvas>
@@ -50,6 +50,8 @@
         Close
     </button>
     </dialog>
+    </header>
+
     <nav>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
@@ -58,8 +60,6 @@
         <a href="#contact">Contact</a>
         <a href="projects.html">All Projects</a>
     </nav>
-    
-    </header>
     <main>
     <section id="about">
     <h2>About Me</h2>
@@ -292,7 +292,7 @@ How I Built It
 
 
             <article class="card" id="caafi-ai">
-            <h3>CAAFI_AI</h3>
+            <h3>CAAFI_AI <span class="badge">New</span></h3>
 
             <img src="images/caafi-ai.PNG"
                 alt="Screenshot of the CAAFI AI health assistant"
@@ -659,6 +659,7 @@ How I Built It
         chartCtx.fillRect(230, 94, 35, 36);
         chartCtx.fillText("SQL", 247, 145);
     </script>
-  </body>
+  <a href="#top" class="back-to-top">↑ Top</a>
+</body>
 </html>
 
